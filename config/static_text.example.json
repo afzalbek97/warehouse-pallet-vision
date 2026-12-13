@@ -1,0 +1,14 @@
+{
+  "_comment": "Copy to config/static_text.json. Text printed on EVERY carton (company name, address words, phone-number groups). It is filtered out before matching because it repeats on every box and would otherwise win the vote over the product name.",
+  "text_patterns": [
+    "ACME",
+    "에이크미",
+    "물류센터",
+    "산업로"
+  ],
+  "number_tokens": [
+    "031",
+    "555",
+    "0100"
+  ]
+}

@@ -1,0 +1,16 @@
+# Core runtime: detection, tracking, OCR
+numpy
+opencv-python
+pillow
+torch            # for CUDA, install the matching wheel from pytorch.org first
+ultralytics
+easyocr
+rapidfuzz
+
+# Used by the counting apps (plots, optional backend client, box counting)
+matplotlib
+requests
+scikit-learn
+
+# Tests
+pytest

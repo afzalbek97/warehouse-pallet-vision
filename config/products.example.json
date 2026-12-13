@@ -1,0 +1,17 @@
+{
+  "_comment": "Synthetic sample catalogue showing the format. Copy to config/products.json and replace with the real catalogue. The entries deliberately include the hard cases the matcher must handle: names differing only in digits, identical names separable by quantity, and names differing only by a lot code.",
+  "products": [
+    {"code": "ITEM_1",  "name": "크림 컵 180g",            "category": "용기", "unit_qty": 600},
+    {"code": "ITEM_2",  "name": "크림 컵 380g",            "category": "용기", "unit_qty": 400},
+    {"code": "ITEM_3",  "name": "피클 용기 70g",           "category": "용기", "unit_qty": 900},
+    {"code": "ITEM_4",  "name": "피클 용기 80g",           "category": "용기", "unit_qty": 850},
+    {"code": "ITEM_5",  "name": "종이컵 1Cup",             "category": "컵",   "unit_qty": 1000},
+    {"code": "ITEM_6",  "name": "종이컵 3Cup",             "category": "컵",   "unit_qty": 500},
+    {"code": "ITEM_7",  "name": "두부 용기 1kg",           "category": "용기", "unit_qty": 480},
+    {"code": "ITEM_8",  "name": "두부 용기 1kg",           "category": "용기", "unit_qty": 416},
+    {"code": "ITEM_9",  "name": "과일 트레이 26-1",        "category": "트레이", "unit_qty": 300},
+    {"code": "ITEM_10", "name": "과일 트레이 25-1",        "category": "트레이", "unit_qty": 300},
+    {"code": "ITEM_11", "name": "사과주스 병 1L",          "category": "병",   "unit_qty": 240},
+    {"code": "ITEM_12", "name": "우유 팩 1020ml",          "category": "팩",   "unit_qty": 360}
+  ]
+}

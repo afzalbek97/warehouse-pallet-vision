@@ -1,0 +1,35 @@
+# Secrets and site-specific configuration
+.env
+config/products.json
+config/static_text.json
+config/tripwire_lines.json
+
+# Models, recordings and generated output
+models/
+data/
+outputs/
+ocr_test_crops/
+detected_labels/
+*.engine
+*.pt
+*.avi
+*.mp4
+ocr_test_report.json
+# Raw Ultralytics run folders: weights, batch mosaics with client packaging,
+# server paths. Curated copies live in training/<version>/.
+affzal3_*/
+runs/
+*_batch*.jpg
+labels*.jpg
+Script_statuses.txt
+
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
+
+# Local recordings / site annotations produced by the counting apps
+Prediction_outputs/
+Annotated_slots/

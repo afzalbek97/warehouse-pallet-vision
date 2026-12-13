@@ -1,0 +1,7 @@
+{
+  "_comment": "Copy to config/tripwire_lines.json. Coordinates are normalised to [0, 1] so the file is independent of stream resolution. Crossing line 1 then line 2 is INPUT; 2 then 1 is OUTPUT. Create with tools/draw_tripwires.py.",
+  "lines": [
+    {"order": 1, "points_norm": [[0.20, 0.35], [0.80, 0.35]]},
+    {"order": 2, "points_norm": [[0.20, 0.65], [0.80, 0.65]]}
+  ]
+}

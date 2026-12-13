@@ -1,0 +1,7 @@
+{
+  "_comment": "Demo tripwires for `python run.py demo`: two vertical lines in the middle of a webcam view. Walking left -> right crosses line 1 then 2 (INPUT); right -> left is OUTPUT.",
+  "lines": [
+    {"order": 1, "points_norm": [[0.45, 0.05], [0.45, 0.95]]},
+    {"order": 2, "points_norm": [[0.55, 0.05], [0.55, 0.95]]}
+  ]
+}

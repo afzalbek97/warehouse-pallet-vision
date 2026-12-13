@@ -1,0 +1,3 @@
+# Minimal set for the unit tests (CI); the full pipeline needs requirements.txt
+rapidfuzz
+pytest
