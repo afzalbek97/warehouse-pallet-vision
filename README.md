@@ -61,7 +61,7 @@ counting, label OCR and backend reporting. I took it from prototype to an
 on-site deployment.
 
 - **Detection model.** I redesigned the inherited 8-class, pallet-oriented
-  model into a 6-class production model. I rebuilt the dataset (16,000+
+  model into a 6-class production model. I rebuilt the dataset (17,959
   images, class balance and small-object work) and introduced
   model-assisted auto-labeling with human review. Over iterations V6 → V11,
   validation reached **95.1% mAP50-95 / 99.3% mAP50** (YOLO11n, 1024 px,

@@ -42,7 +42,7 @@ The goal was data **quality and coverage**, not raw image count.
 - Analysed class distribution and added examples for under-represented
   classes.
 - Kept separate train / validation / test splits.
-- Grew the dataset past 16,000 images over the course of development.
+- Grew the dataset to 17,959 images, the set the final V11 model was trained on.
 
 **Scale imbalance.** A4 labels occupy a large part of the frame while
 product labels are small objects. Left alone, the model learns the large,
